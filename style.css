@@ -5,3 +5,6 @@ h2{font-size:19px;margin-top:32px}
 a{color:#0b57d0}
 code{background:#eee;padding:1px 5px;border-radius:4px;font-size:14px}
 .muted{color:#666;font-size:14px}
+.yt{display:flex;gap:14px;align-items:flex-start;border:1px solid #e3e3e3;border-left:4px solid #ff0000;background:#fff;border-radius:8px;padding:14px 16px;margin:24px 0}
+.yt p{margin:0}
+.yt-badge{flex:none;background:#ff0000;color:#fff;font-weight:700;font-size:14px;letter-spacing:.2px;padding:4px 10px;border-radius:6px}
